@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag Datalist</title>
+</head>
+<body>
+    <h1>Pembelajaran Tag Datalist</h1>
+
+    <form action="">
+        <label for="Browser">Pilih Browser Anda:</label>
+        <input list="browsers" name="Browser" id="Browser" type="text" placeholder="Masukkan Browser Anda">
+        <datalist id="browsers">
+            <option value="Chrome">Chrome</option>
+            <option value="Firefox">Firefox</option>
+            <option value="Safari">Safari</option>
+            <option value="Edge">Edge</option>
+        </datalist>
+        <br> <br>
+
+        <label for="Negara">Pilih Negara Anda:</label>
+        <input list="negara" name="Negara" id="Negara" type="text" placeholder="Masukkan Negara Anda">
+        <datalist id="negara">
+            <option value="Indonesia">Indonesia</option>
+            <option value="Malaysia">Malaysia</option>
+            <option value="Singapore">Singapore</option>
+            <option value="Thailand">Thailand</option>
+        </datalist>
+        <br> <br>
+
+        <label for="angka">Pilih Angka Anda:</label>
+        <input list="angka" type="number" name="angka" id="angka" max="4" min="1" step="1">
+        <datalist id="angka">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+        </datalist>
+        <br> <br>
+        <button type="submit"> kirim data</button>
+    </form>
+</body>
+</html>

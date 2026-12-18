@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 19</title>
+</head>
+<body>
+
+    <!-- rowspan adalah atribut untuk menggabungkan beberapa baris secara vertikal (atas ke bawah) -->
+    <!-- colspan adalah atribut untuk menggabungkan beberapa kolom secara horizontal (kiri ke kanan) -->
+
+    <table border="1" cellspacing="1" cellpadding="10" align="center">
+        <caption>colspan dan rowspan</caption>
+        <tr>
+            <th>Kolom 1</th>
+            <th>Kolom 2</th>
+            <th>Kolom 3</th>
+        </tr>
+        <tr>
+            <td colspan="2">Isi 1</td>
+            <!-- <td>Isi 2</td> -->
+            <td>Isi 3</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Isi 4</td>
+            <td>Isi 5</td>
+            <td rowspan="2">Isi 6</td>
+        </tr>
+        <tr>
+            <!-- <td>Isi 7</td> -->
+            <td>Isi 8</td>  
+            <!-- <td>Isi 9</td> -->
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag object</title>
+</head>
+<body>
+
+<!--
+PENJELASAN TYPE (MIME TYPE) PADA HTML
+
+1. text/html
+   Digunakan untuk menentukan bahwa file
+   yang ditampilkan berformat HTML.
+
+2. application/pdf
+   Digunakan untuk menentukan bahwa file
+   yang ditampilkan berformat PDF.
+
+3. image/png
+   Digunakan untuk menentukan bahwa file
+   yang ditampilkan adalah gambar PNG.
+
+4. image/jpeg
+   Digunakan untuk menentukan bahwa file
+   yang ditampilkan adalah gambar JPG atau JPEG.
+
+5. audio/mpeg
+   Digunakan untuk menentukan bahwa file
+   yang ditampilkan adalah audio berformat MP3.
+
+6. video/mp4
+   Digunakan untuk menentukan bahwa file
+    yang ditampilkan adalah video berformat MP4.
+
+Keterangan:
+- data  : Lokasi file yang akan ditampilkan.
+- type  : Jenis atau format file (MIME Type).
+- width : Mengatur lebar objek.
+- height: Mengatur tinggi objek.
+-->
+
+    <object data="multimedia/fandi.pdf" type="application/pdf" width="200" height="200">
+        <p>Browser Anda tidak mendukung object PDF. Silakan unduh file PDF.</p>
+        <a href="multimedia/fandi.pdf">di sini</a>
+    </object>
+    <br>
+
+    <object data="https://www.wikipedia.org/" type="text/html" width="500" height="600">
+        <p>Browser Anda tidak mendukung object HTML. Silakan kunjungi tautan berikut:</p>
+        <a href="https://www.wikipedia.org/" target="_blank">https://www.wikipedia.org/</a>
+    </object>
+</body>
+</html>
