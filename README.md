@@ -31,12 +31,6 @@ Repository ini dibuat sebagai tempat dokumentasi pembelajaran sekaligus sumber r
 4. Jalankan file melalui browser.
 5. Pelajari, modifikasi, dan kembangkan kode sesuai kebutuhan.
 
-## 🤝 Terbuka untuk Semua
-
-Silakan gunakan kumpulan source code ini sebagai bahan belajar, referensi, maupun latihan dalam mengembangkan kemampuan HTML.
-
----
-
 **Belajar Bersama, Berkarya Bersama.**
 
 *Terus Belajar, Terus Berkembang, dan Jangan Berhenti Berkarya.* 💙
