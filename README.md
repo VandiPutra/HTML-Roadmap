@@ -17,7 +17,7 @@ Repository ini berisi kumpulan kode program HTML, contoh penerapan elemen HTML, 
 - Semantic HTML
 - Audio dan Video
 - HTML5 Elements
-- Latihan dan Mini Project
+- Latihan HTML
 
 ## 🎯 Tujuan Repository
 
